@@ -15,6 +15,7 @@ Works with Claude Code, Claude.ai, Codex, Cursor, Gemini CLI, ChatGPT, and any a
 [![Release](https://img.shields.io/github/v/release/alfaris/full-production-studio)](https://github.com/alfaris/full-production-studio/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-f47b20.svg)](CONTRIBUTING.md)
+[![skills.sh](https://skills.sh/b/alfaris/full-production-studio)](https://skills.sh/alfaris/full-production-studio)
 
 </div>
 
