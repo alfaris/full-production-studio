@@ -160,6 +160,16 @@
     "original": true
   },
   {
+    "name": "style-trainer",
+    "category": "studio",
+    "repo": "alfaris/full-production-studio",
+    "path": "originals/style-trainer",
+    "description": "Trains the studio on one editing style (the creator's own edits, or an editor's or client's look they have rights to follow) from a folder of reference videos and a visual breakdown board, and saves it as a reusable style skill with a rule book, a lookbook and a library of every animation. The studio-director and motion-designer then load that skill to edit new videos in the same style. Use when the user says \"edit it in my style\", \"make it look like these reels\", \"train Claude on my editing style\", \"learn this style from my videos\", or \"عايزه يمنتج بنفس ستايلي\", \"علّم الـAI ستايل المونتاج بتاعي\".",
+    "toolkit": false,
+    "note": "",
+    "original": true
+  },
+  {
     "name": "find-your-margin",
     "category": "ideas",
     "repo": "cdeistopened/content-os",

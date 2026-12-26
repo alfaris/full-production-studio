@@ -34,6 +34,7 @@ Deliverables:               e.g. intro 4 s, 6 lower thirds, 3 data callouts, out
 Aspect / fps / resolution:  9:16 · 30 fps · 1080×1920   (match the edit's timeline fps: never mix 25/30/60)
 Language & direction:       Arabic RTL / English / mixed
 Brand:                      colors (hex), fonts, logo file, existing templates
+Style skill:                style-<name> if one exists (from style-trainer), else none
 Energy:                     calm · confident · punchy · playful   (pick one)
 Where it lives:             full-screen scenes / overlays on footage / both
 Tool route:                 see §3
@@ -63,11 +64,32 @@ Safe area: 9:16 → keep text out of the top 14% and bottom 22% (platform UI); 1
 
 Numbers come from `motion-design`. Load it for springs, stagger and colour rules instead of guessing.
 
+**If a style skill exists** (`style-<name>`, made by `style-trainer`), it *is* the Motion Spec: copy its rule book numbers and lookbook here instead of inventing new ones, and use its `references/` library as the model for each element. **If not**, and the job is a premium-looking talking-head reel, read `premium-reels.md` in this folder for the element vocabulary (captions, chapter badges, script-driven pops, hooks, full-screen scenes).
+
 Reading-time rule: hold any text for **at least 0.3 s per word + 0.5 s**, and Arabic for at least 0.35 s per word. If the script doesn't give that time, escalate. Don't rush the text.
 
-### 2b. Storyboard (beat sheet)
+### 2b. Scene plan: the user plans, you build
 
-Go through the script line by line. Every motion element is tied to a spoken word or a beat, never to a random time.
+**Don't let the AI decide what the edit shows.** An edit the AI plans by itself comes out generic. The user decides *what* each scene shows; the style (spec or style skill) decides *how* it looks; you do the work.
+
+1. Work from the **cut transcript** (after silences and bad takes are removed; see `studio-director` stage 3), so every line has its final timing.
+2. Make a **scene plan document** (`motion/plan.md`, or a doc/sheet the user can type in) with one row per script line or beat:
+
+```
+| # | Time | Script line | Options from the style (pick or write your own) | Your plan |
+|---|---|---|---|---|
+| 1 | 0.0–2.6 | "Getting hired as an editor comes down to 3 steps" | A notification pop-up (payment) · B 3 chapter badges · C full-screen text · D counter "3" | |
+| 2 | 2.6–4.9 | "The problem is 90% give up after step 2" | A face-track + desaturate (pattern break) · B counter 90% · C full-screen text · D before/after | |
+```
+
+   - Offer **4 options per scene**, drawn from the style skill's trigger table (or `premium-reels.md`), suited to what the line says. Leave **"Your plan" empty**.
+3. Hand it to the user (through the director) with one instruction: *spend about 15 minutes going through it as the viewer would. For each line, ask what would make you understand it, or keep watching. Pick an option or write your own.*
+4. **Never fill the "Your plan" column yourself.** If the user says "you choose", mark your picks as `recommended` and they still go through the storyboard approval (§2d) before anything is built.
+5. The filled plan becomes the storyboard's *On screen* column. Build from **the plan for what** and **the style for how**.
+
+### 2c. Storyboard (beat sheet)
+
+Go through the plan line by line. Every motion element is tied to a spoken word or a beat, never to a random time.
 
 ```
 | # | Time (s) | Script line / beat | On screen | Motion | Element type | Skill |
@@ -82,7 +104,7 @@ Rules:
 - **One focal point per frame.** If two elements compete, one of them waits.
 - Mark which beats are **full-screen** and which are **overlays** on footage. Overlays need alpha (§5).
 
-### 2c. Show the storyboard to the user (approval gate)
+### 2d. Show the storyboard to the user (approval gate)
 
 **The user approves the storyboard. The director doesn't approve it for them.** When a director is running, hand it to the director, who presents it to the user as the stage 4 decision. Nothing gets animated before the user says yes. This is the cheapest point to change direction: changing a frame costs minutes, changing an animation costs hours.
 
@@ -94,6 +116,8 @@ Make it something the user can **see**, not just a table to read:
 4. **One decision:** approve / change one thing (by frame number) / pick style frame A or B. Don't ask "any feedback?".
 
 If you can't render (chat-only AI), give each frame a short layout sketch in text (what's where, top/middle/bottom, right/left) plus the table, and say plainly that **no frames are rendered yet**.
+
+When the user wrote the scene plan and an approved style skill sets the look, the style frame can be skipped (the look is already approved); the storyboard sheet still is not.
 
 Record the approval in the brief (`Storyboard: approved by user, <date>, v<n>`). If the script or timing changes after approval, show the changed frames again; don't slip them in.
 
@@ -123,6 +147,7 @@ Skills marked 🧰 in the catalog (e.g. `motion-design`, `review-loop`, `sound-d
 
 ## 5. Review and render
 
+- **The first full draft goes to the user.** Even when it looks great, expect **1–2 review rounds** before it's right. Ask the user (through the director) to watch it and send **all notes in one batch, by scene number**: speed (e.g. "faster slide-down on the notification"), scale, remove, replace ("show a real example here"), smooth (a zoom), redesign a scene, or fix a mistake. Apply the whole batch in one pass; re-render only the scenes that changed, then show the new draft. Add the approved changes to the style skill (`style-trainer` §8) so the next video starts better.
 - **Draft first:** half resolution, then contact sheets at every beat (`review-loop`). You can't watch the video, but you can look at frames. **Never report a render as done without looking at its frames.**
 - **Checklist** (all must pass):
   - [ ] No linear easing except continuous motion (rotation, drift, grain)
@@ -158,7 +183,9 @@ Deliverables:  (only files that really exist, with path, duration, format, alpha
   - motion/out/03_lowerthird-ahmed_9x16_30.mov · 3.2 s · ProRes 4444 · alpha
 Placement:     where each file goes in the edit (timecode or script line), and which track
 Motion Spec:   motion/spec.md (reuse for the next video in this series)
+Scene plan:    motion/plan.md · written by the user (date)
 Storyboard:    motion/storyboard.png · style frame · approved by user (date, version)
+Draft review:  rounds done, notes applied
 Gate check:    easing ✔  readability ✔  safe area ✔  Arabic ✔  review-loop sheets looked at ✔
 Assumptions:   what I decided without asking
 Escalations:   script/plan problems the director needs to decide on
@@ -177,6 +204,76 @@ If files can't be written (chat-only AI), deliver the code/spec inline and say c
 - **Time is the script's.** Motion fits the spoken timing. If it doesn't fit, escalate. Don't speed up the speech or squash the reading time.
 - **Arabic is not a translation layer.** Design Arabic layouts right-to-left from the start (reading flow, reveal direction, where the eye lands). Don't mirror an English layout.
 - **Save the system.** Write `motion/spec.md` so the next video in the series starts from the same look.
+
+
+---
+
+<!-- file: premium-reels.md -->
+
+# Premium talking-head reels: element vocabulary
+
+Load this when the project is a short-form talking-head video (Reels, TikTok, Shorts) aiming for a clean, premium, simple look, **and no trained style skill exists** (`style-trainer`). If a `style-<name>` skill exists, it wins: use its rule book and lookbook, and read this only for gaps.
+
+These are the patterns behind a well-known premium reel style, written as kinds of elements, not one creator's brand. Pick fonts, colours and exact sizes in the Motion Spec (§2a). Measure your own references if you have them.
+
+## 1. Captions (the base layer)
+
+- **Thirds layout.** Split the frame into thirds. The speaker's face lives in the upper two; captions sit in the **lower third**.
+- **Caption bed.** Darken and blur the lower third (a gradient from transparent to ~40–60% black plus a soft background blur) so text reads over any footage without a hard box.
+- **Two fonts.** A clean sans for the regular words and a contrasting **accent face** (a serif italic or script) for the one or two words that carry the line's meaning.
+- **Place the accent words first.** Set the 1–2 accent words, then fit the rest of the sentence into the gaps around them in the sans. The layout follows the meaning, not a fixed line break.
+- **Animation: pop-up + fade + blur-in.** Each caption rises a little, fades in from low opacity and starts slightly blurred (≈ 0.25–0.4 s, ease-out). Exits are quicker or a straight cut to the next caption.
+- **Arabic:** right-to-left, animate whole words, never letters. The accent face is a contrasting **Arabic** display or calligraphic font (see `arabic-motion-typography`), never a Latin script.
+
+## 2. Chapter / listicle markers
+
+For chapter-based videos ("three steps", "five mistakes"):
+
+- A **numbered badge**: a simple shape (e.g. a rhombus) with a slight gradient, a thin outer stroke and the number centred.
+- **Preview early.** Show all chapter badges together in the first seconds, right when the speaker names how many there are. It promises the structure.
+- **Recall each one.** When a chapter starts, bring back the same badge with the chapter's name next to it. Same shape, same animation (pop-up + fade) every time.
+
+## 3. Script-driven UI pops and counters
+
+Pick the element from **what the line says**. Each one appears on the word that triggers it.
+
+| When the line… | Element |
+|---|---|
+| compares two things, or shows a change | **Before / after**: one object on the left, one on the right, linked by one clean, simple arrow |
+| names an app, a platform, a payment, an event | **Notification pop-up**: blurred card, the app's logo, one line of text like a real notification (e.g. a payment notification for a money hook) |
+| says a time, a count, a percentage | **Circular counter**: grey ring as the track, accent-colour ring as the progress, the number counting up in the middle |
+| lists several things | **Blurred card** that pops up, with the items revealed **one at a time** in the order they're said |
+
+Use logos and UI only where the creator has the right to show them, and never fake a real company's notification as proof of a result that didn't happen.
+
+## 4. The hook: speaker + text + visual
+
+Build the first 1–3 s from three pieces:
+
+1. **Speaker.** Frame so the speaker's **eyes sit on the upper-third line**. The viewer sees a face and connects at once.
+2. **Text.** Read the hook line and ask: *what about this makes the viewer want to keep watching?* Put **that** on screen, in the caption style but bigger.
+3. **Visual.** Ask: *what can I show that supports the text?* For example, a pop-up of what the video will teach, a timer if the promise is "in 60 seconds", or the chapter badges if the line says "three steps".
+
+## 5. Full-screen animations
+
+These replace the A-roll. In this style they take up **around half the edit** and carry the most impact. Choose by what the line needs:
+
+| Kind | Use it for |
+|---|---|
+| **Listicle / timeline scene** | Moving the viewer from one point to the next: a timeline, chapter cards, text and elements sliding by |
+| **Single-element showcase** | One thing fills the frame: a screen recording, a sample, a result |
+| **Full-screen text** | A key sentence: background and text in strong contrast so it's read, not just seen |
+| **Out-of-screen zoom** | Pulling back out of the A-roll to reveal other screens or examples, then panning between them (e.g. from "raw footage" to "final edit") |
+
+## 6. Pattern breaks
+
+A line that turns the story (a problem, a twist, "but 90% give up…") can break the pattern: **track the speaker's face** (keep the tip of the nose in the centre of the frame) with a slow punch-in, **desaturate** the picture, and ask `sound-designer` for **reverb** on that line. Keep it to one or two per video.
+
+## 7. Rhythm
+
+- Something changes on screen every 2–4 s (the stage 3 gate).
+- Restraint inside each scene: one focal point, one accent colour.
+- Consistency across scenes: the same element type always animates the same way.
 
 
 ---

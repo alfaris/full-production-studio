@@ -17,7 +17,7 @@
 
 <div dir="rtl">
 
-77 سكيل مفتوحة المصدر لصنّاع المحتوى والفيديو، بتغطي كل مرحلة من أول فكرة لحد التصدير النهائي.
+78 سكيل مفتوحة المصدر لصنّاع المحتوى والفيديو، بتغطي كل مرحلة من أول فكرة لحد التصدير النهائي.
 فيها **مخرج** بيدير المشروع كله، وأول سكيلز **معمولة للعربي من الأساس** لصنّاع المحتوى العرب.
 بتشتغل على: Claude Code، Claude.ai، Codex، Cursor، Gemini CLI، ChatGPT، وأي AI بيقرا ملفات `SKILL.md`.
 
@@ -54,11 +54,11 @@
 
 ## 🎬 ابدأ من هنا: المخرج
 
-77 سكيل رقم كبير، ومش محتاج تحفظ ولا واحدة منهم. ركّب الاستوديو وقول للـAI:
+78 سكيل رقم كبير، ومش محتاج تحفظ ولا واحدة منهم. ركّب الاستوديو وقول للـAI:
 
 > «استخدم studio-director، واعملي ريل ٤٥ ثانية عن ___»
 
-سكيل [`studio-director`](skills/studio-director/SKILL.md) بيدير المشروع زي أي إنتاج حقيقي: **فكرة ← سكريبت ← توزيع المشاهد ← موشن ← مونتاج ← كابشنز ← تصدير**. في كل مرحلة بيختار السكيل المناسبة، ويراجع النتيجة على معايير جودة، وياخد منك قرار واحد قبل ما يكمّل. ومعاه فريق رؤساء أقسام، كل واحد بيرجع له بتقرير تسليم: [`motion-designer`](skills/motion-designer/SKILL.md) للموشن، و[`colorist`](skills/colorist/SKILL.md) للألوان، و[`sound-designer`](skills/sound-designer/SKILL.md) للصوت، و[`packaging-lead`](skills/packaging-lead/SKILL.md) للعنوان والثمبنيل والكابشنز، و[`distribution-lead`](skills/distribution-lead/SKILL.md) للتصدير والريلز والنشر.
+سكيل [`studio-director`](skills/studio-director/SKILL.md) بيدير المشروع زي أي إنتاج حقيقي: **فكرة ← سكريبت ← توزيع المشاهد ← موشن ← مونتاج ← كابشنز ← تصدير**. في كل مرحلة بيختار السكيل المناسبة، ويراجع النتيجة على معايير جودة، وياخد منك قرار واحد قبل ما يكمّل. ومعاه فريق رؤساء أقسام، كل واحد بيرجع له بتقرير تسليم: [`motion-designer`](skills/motion-designer/SKILL.md) للموشن، و[`colorist`](skills/colorist/SKILL.md) للألوان، و[`sound-designer`](skills/sound-designer/SKILL.md) للصوت، و[`packaging-lead`](skills/packaging-lead/SKILL.md) للعنوان والثمبنيل والكابشنز، و[`distribution-lead`](skills/distribution-lead/SKILL.md) للتصدير والريلز والنشر. وعايز كل فيديو يطلع بستايل المونتاج *بتاعك*؟ [`style-trainer`](skills/style-trainer/SKILL.md) بيتعلّمه من أحسن فيديوهاتك ويحفظه كسكيل ستايل الفريق بيشتغل بيها، وإنت اللي بتخطط كل مشهد هيعرض إيه.
 
 ## 🌍 سكيلز معمولة للعربي
 
@@ -79,7 +79,7 @@
 
 ## 📦 باقات جاهزة
 
-مش عايز الـ77 كلهم؟ ركّب باقة:
+مش عايز الـ78 كلهم؟ ركّب باقة:
 
 </div>
 
@@ -94,13 +94,13 @@ npx skills add alfaris/full-production-studio --skill studio-director --skill pa
 npx skills add alfaris/full-production-studio --skill studio-director --skill packaging-lead --skill distribution-lead --skill yt-plan --skill yt-script --skill yt-package --skill yt-retention --skill yt-seo --skill yt-chapters --skill yt-edit
 
 # 📱 ريلز / تيك توك / شورتس
-npx skills add alfaris/full-production-studio --skill studio-director --skill packaging-lead --skill distribution-lead --skill short-form-video --skill yt-shorts --skill hook-and-headline-writing --skill video-caption-creation --skill reframe-social
+npx skills add alfaris/full-production-studio --skill studio-director --skill style-trainer --skill packaging-lead --skill distribution-lead --skill short-form-video --skill yt-shorts --skill hook-and-headline-writing --skill video-caption-creation --skill reframe-social
 
 # 🎥 موشن ديزاينر
-npx skills add alfaris/full-production-studio --skill studio-director --skill motion-designer --skill sound-designer --skill motion-design --skill remotion-motion-graphics --skill motion-design-html --skill review-loop --skill sound-design --skill arabic-motion-typography
+npx skills add alfaris/full-production-studio --skill studio-director --skill style-trainer --skill motion-designer --skill sound-designer --skill motion-design --skill remotion-motion-graphics --skill motion-design-html --skill review-loop --skill sound-design --skill arabic-motion-typography
 
 # ✂️ مونتير: بيتعلّم طريقتك إنت في المونتاج لكل عميل (Claude Code)
-npx skills add alfaris/full-production-studio --skill studio-director --skill editor-apprentice --skill colorist --skill sound-designer --skill arabic-transcript-cleanup --skill cutting-rhythm --skill filler-removal --skill captions --skill audio-edit --skill color-grade
+npx skills add alfaris/full-production-studio --skill studio-director --skill style-trainer --skill editor-apprentice --skill colorist --skill sound-designer --skill arabic-transcript-cleanup --skill cutting-rhythm --skill filler-removal --skill captions --skill audio-edit --skill color-grade
 ```
 
 <div dir="rtl">
@@ -177,7 +177,7 @@ git clone https://github.com/alfaris/full-production-studio && cd full-productio
 > وصف السكيلز بالإنجليزي زي ما كاتبه أصحابها الأصليين. الـAI بيفهمها ويرد عليك بلغتك عادي.
 
 <!-- BEGIN:CATALOG -->
-### ⭐ أصلي من الاستوديو (16)
+### ⭐ أصلي من الاستوديو (17)
 
 _سكيلز معمولة للريبو ده: المخرج اللي بيشغّل الخط كله، وسكيلز معمولة للعربي من الأساس_
 
@@ -199,6 +199,7 @@ _سكيلز معمولة للريبو ده: المخرج اللي بيشغّل �
 | [`packaging-lead`](skills/packaging-lead/SKILL.md) | مسؤول التغليف في الاستوديو، وبيرجع للمخرج: العنوان والثمبنيل كزوج واحد، والكابشنز، والوصف، والشابترز، والتاجز، والتعليق المثبّت، وبيتأكد إن الفيديو بيوفّي بالوعد في أول… | [alfaris](https://github.com/alfaris/full-production-studio) |
 | [`sound-designer`](skills/sound-designer/SKILL.md) | الساوند ديزاينر بتاع الاستوديو، وبيرجع للمخرج: بينضّف الصوت، ويحط المزيكا (أو من غير مزيكا لو حابب) والمؤثرات على الموشن، ويعمل الميكس على −14 LUFS، ويسلّم الميكس… | [alfaris](https://github.com/alfaris/full-production-studio) |
 | [`studio-director`](skills/studio-director/SKILL.md) | المخرج: بياخد فكرة الفيديو ويمشّيها على الخط كله (فكرة ← سكريبت ← مشاهد ← موشن ← مونتاج ← كابشنز ← تصدير)، ويختار السكيل المناسبة لكل مرحلة، ويراجع النتيجة قبل ما يكمّل. | [alfaris](https://github.com/alfaris/full-production-studio) |
+| [`style-trainer`](skills/style-trainer/SKILL.md) | بيعلّم الاستوديو ستايل المونتاج بتاعك من فيديوهاتك المرجعية ولوحة سكرين شوتس: بيحلل كل فريم والكلام وتوقيت كل انيميشن، ويطلع سكيل ستايل فيها كتاب القواعد واللوك بوك… | [alfaris](https://github.com/alfaris/full-production-studio) |
 
 ### 💡 أفكار (8)
 

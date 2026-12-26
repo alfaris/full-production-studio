@@ -8,7 +8,7 @@
 
 ### [🌐 Browse all skills →](https://alfaris.github.io/full-production-studio/)
 
-77 open-source **AI skills** for video & content creators, covering every stage from the first idea to the final export.<br>
+78 open-source **AI skills** for video & content creators, covering every stage from the first idea to the final export.<br>
 A **studio director** that runs the whole pipeline, plus the first **Arabic-first** creator skills.<br>
 Works with Claude Code, Claude.ai, Codex, Cursor, Gemini CLI, ChatGPT, and any agent that reads `SKILL.md`.
 
@@ -52,11 +52,11 @@ Same input, without and with the studio. The caption and typography frames are *
 
 ## 🎬 Start here: the Studio Director
 
-77 skills is a lot. You don't have to know any of them. Install the studio and tell your AI:
+78 skills is a lot. You don't have to know any of them. Install the studio and tell your AI:
 
 > *"Use studio-director. Make me a 45-second reel about ___."*
 
-[`studio-director`](skills/studio-director/SKILL.md) runs the project like a real production: **idea → script → visual plan → motion → edit → captions → export**. At each stage it picks the right skill, checks the result against a quality gate, and asks you for one decision before moving on. It runs a team of department heads that each report back with a handoff: [`motion-designer`](skills/motion-designer/SKILL.md) for motion graphics, [`colorist`](skills/colorist/SKILL.md) for the grade, [`sound-designer`](skills/sound-designer/SKILL.md) for the mix, [`packaging-lead`](skills/packaging-lead/SKILL.md) for title, thumbnail and captions, and [`distribution-lead`](skills/distribution-lead/SKILL.md) for exports, cut-downs and posting.
+[`studio-director`](skills/studio-director/SKILL.md) runs the project like a real production: **idea → script → visual plan → motion → edit → captions → export**. At each stage it picks the right skill, checks the result against a quality gate, and asks you for one decision before moving on. It runs a team of department heads that each report back with a handoff: [`motion-designer`](skills/motion-designer/SKILL.md) for motion graphics, [`colorist`](skills/colorist/SKILL.md) for the grade, [`sound-designer`](skills/sound-designer/SKILL.md) for the mix, [`packaging-lead`](skills/packaging-lead/SKILL.md) for title, thumbnail and captions, and [`distribution-lead`](skills/distribution-lead/SKILL.md) for exports, cut-downs and posting. Want every video in *your* editing style? [`style-trainer`](skills/style-trainer/SKILL.md) learns it from your best edits and saves it as a style skill the team builds with, while you plan what each scene shows.
 
 ## 🌍 Arabic-first skills
 
@@ -77,7 +77,7 @@ The first open skills built **for Arabic creators**, not translated. They handle
 
 ## 📦 Starter packs
 
-Don't want all 77? Install a pack:
+Don't want all 78? Install a pack:
 
 ```bash
 # 🎬 Director: one skill that orchestrates everything else you install
@@ -90,13 +90,13 @@ npx skills add alfaris/full-production-studio --skill studio-director --skill pa
 npx skills add alfaris/full-production-studio --skill studio-director --skill packaging-lead --skill distribution-lead --skill yt-plan --skill yt-script --skill yt-package --skill yt-retention --skill yt-seo --skill yt-chapters --skill yt-edit
 
 # 📱 Reels / TikTok / Shorts
-npx skills add alfaris/full-production-studio --skill studio-director --skill packaging-lead --skill distribution-lead --skill short-form-video --skill yt-shorts --skill hook-and-headline-writing --skill video-caption-creation --skill reframe-social
+npx skills add alfaris/full-production-studio --skill studio-director --skill style-trainer --skill packaging-lead --skill distribution-lead --skill short-form-video --skill yt-shorts --skill hook-and-headline-writing --skill video-caption-creation --skill reframe-social
 
 # 🎥 Motion designer
-npx skills add alfaris/full-production-studio --skill studio-director --skill motion-designer --skill sound-designer --skill motion-design --skill remotion-motion-graphics --skill motion-design-html --skill review-loop --skill sound-design --skill arabic-motion-typography
+npx skills add alfaris/full-production-studio --skill studio-director --skill style-trainer --skill motion-designer --skill sound-designer --skill motion-design --skill remotion-motion-graphics --skill motion-design-html --skill review-loop --skill sound-design --skill arabic-motion-typography
 
 # ✂️ Video editor: learns how YOU edit, per client (Claude Code)
-npx skills add alfaris/full-production-studio --skill studio-director --skill editor-apprentice --skill colorist --skill sound-designer --skill arabic-transcript-cleanup --skill cutting-rhythm --skill filler-removal --skill captions --skill audio-edit --skill color-grade
+npx skills add alfaris/full-production-studio --skill studio-director --skill style-trainer --skill editor-apprentice --skill colorist --skill sound-designer --skill arabic-transcript-cleanup --skill cutting-rhythm --skill filler-removal --skill captions --skill audio-edit --skill color-grade
 ```
 
 ---
@@ -147,7 +147,7 @@ Download a skill `.md` from the [latest release](https://github.com/alfaris/full
 ## 📚 Skills
 
 <!-- BEGIN:CATALOG -->
-### ⭐ Studio originals (16)
+### ⭐ Studio originals (17)
 
 _Written for this repo: the studio director that runs the whole pipeline, plus Arabic-first skills for Arab creators_
 
@@ -169,6 +169,7 @@ _Written for this repo: the studio director that runs the whole pipeline, plus A
 | [`packaging-lead`](skills/packaging-lead/SKILL.md) | The studio's Packaging Lead. Owns stage 6 for the studio-director, turning the finished video into everything a viewer sees before and around it, which covers the title… | [alfaris](https://github.com/alfaris/full-production-studio) |
 | [`sound-designer`](skills/sound-designer/SKILL.md) | The studio's Sound Designer. Owns the sound of a video for the studio-director, covering dialogue cleanup, music bed and ducking, sound effects synced to picture and… | [alfaris](https://github.com/alfaris/full-production-studio) |
 | [`studio-director`](skills/studio-director/SKILL.md) | The director of Full Production Studio. Takes a raw video idea and runs it through the whole pipeline (idea → script → visual plan → motion → edit → captions → export),… | [alfaris](https://github.com/alfaris/full-production-studio) |
+| [`style-trainer`](skills/style-trainer/SKILL.md) | Trains the studio on one editing style (the creator's own edits, or an editor's or client's look they have rights to follow) from a folder of reference videos and a… | [alfaris](https://github.com/alfaris/full-production-studio) |
 
 ### 💡 Ideas (8)
 
