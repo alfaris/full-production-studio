@@ -70,7 +70,10 @@ Diagnose before you process: run `astats` (RMS vs peak) and `volumedetect` and l
 
 Load **`sound-design`** for the method: visual event → sound table, gain hierarchy, key, pan. If its toolkit isn't installed, use its rules and synthesize with plain ffmpeg (`anoisesrc`, `sine`, envelopes) or use licensed SFX files.
 
+- **Work on the final picture.** Start only after the first-draft review changes are in (`motion-designer` §5). A cue sheet built on an old draft is wrong wherever a scene changed.
+- **Cue sheet first.** Before placing any sound, list **every event on screen** in order: time, what happens (caption pop, notification slides in, counter ticks, zoom out, scene change), and which sound goes with it (or "silent"). Read the times from the motion timeline (`timeline.json` or the storyboard). Then place the sounds, then **double-check every level** against the voice, then add the music last.
 - **Read the motion timeline** from `motion-designer` (`timeline.json` or its storyboard times). Every hit lands on a beat or a frame after it, never before.
+- **Pattern breaks:** when the scene plan marks a pattern-break line (face-track + desaturate), add reverb to that line's voice (a short room or plate, wet ≈ 15–25%) and bring it back dry on the next line.
 - **Accent, don't narrate.** Not every motion gets a sound. Continuous motion (drift, grain, slow zoom) stays silent. One big riser + impact per video.
 - **Levels:** hero hits gain 0.25–0.35, supporting 0.08–0.2. SFX never cover a word. If a hit lands on speech, move it, duck it 6 dB, or drop it.
 - **Pan** follows screen position. Keep the voice centred, always.

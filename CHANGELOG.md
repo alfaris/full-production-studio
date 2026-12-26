@@ -3,6 +3,17 @@
 All notable changes to Full Production Studio. Each release's notes on GitHub come from its section here.
 To release: add a `## vX.Y.Z` section, set the same version in `.claude-plugin/plugin.json`, then push the tag `vX.Y.Z`.
 
+## v1.7.0 — 2026-12-26
+
+Workflow lessons from an editor's breakdown of how he trained Claude to edit his premium Instagram Reels (Joseph, Ultimate Editors: "How to Edit Premium Instagram Reels Using ONLY Claude!").
+
+- **New original: `style-trainer`.** Teaches the studio any editing style from two things the user provides: a reference folder (10–20 of their best edits) and a breakdown board (100+ screenshots grouped by element and annotated). It transcribes every reference word by word, breaks it down frame by frame (design, animation logic, and timing against the script), groups the style into 4–6 keys, and saves a `style-<name>` skill: a rule book of measured numbers, a lookbook, and a library with a still, a keyframe sheet and a breakdown for every animation. It is proven by rebuilding reference scenes side by side for the user, and grows with every video.
+- **The user plans the edit, the studio builds it.** `motion-designer` now makes a scene plan document from the cut transcript: each script line with 4 options from the style and an empty column the user fills, thinking as the viewer. It never fills that column itself. The plan says *what* each scene shows and the style says *how* it looks.
+- `motion-designer` gains `premium-reels.md`, an element vocabulary for clean premium talking-head reels (lower-third caption bed and two-font captions, chapter badges previewed early and recalled, script-driven pops: before/after, notification, circular counter, list card; the speaker + text + visual hook; full-screen scenes; pattern breaks). It uses a trained style skill instead when one exists, and runs a first-draft review: the user sends notes in one batch by scene number, and it applies them in one pass.
+- `studio-director`: asks whether there's a style to match and offers `style-trainer` (stage 0b). Stage 3 is now "Rough cut & visual plan" (silences and bad takes cut from a word-level transcript *before* planning, because the plan and motion are timed to the cut), and the scene plan and first-draft notes are added to the user's creative calls.
+- `sound-designer` starts from the final picture after draft review, writes a cue sheet of every on-screen event before placing sounds, double-checks levels, adds music last, and adds reverb on pattern-break lines.
+- `style-trainer` added to the 📱 Reels/TikTok/Shorts, 🎥 Motion designer and ✂️ Video editor packs.
+
 ## v1.6.0 — 2026-11-09
 
 - **New original: `motion-designer`.** The studio's first department head. It reports to `studio-director` and owns stage 4 (motion graphics): it turns the Project Brief into a Motion Brief, sets a Motion Spec (palette, type, easing, durations, safe areas), storyboards every element against the script, picks the tool route (Remotion, HTML/GSAP, web sims, or a keyframe spec for the editor's own app), builds through the specialist motion skills, reviews frames with `review-loop`, and ends with a **Motion Handoff** report (files, formats, alpha, placement, gate check, escalations).
